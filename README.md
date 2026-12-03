@@ -211,8 +211,6 @@ A Topic foi desenvolvida a partir de um desafio proposto pela **Pague Menos**, c
 
 ## Equipe
 
-Colaboradores humanos listados na página de contribuições do [repositório no GitHub](https://github.com/Amontada-Valley-Codes/plataforma-inovacao-squad03-front-end/graphs/contributors). Os nomes são os informados nos perfis públicos; quando o perfil não informa nome, usamos o usuário do GitHub.
-
 <table>
   <tr>
     <td align="center" width="16.66%">

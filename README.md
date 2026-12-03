@@ -1,173 +1,260 @@
-# TailAdmin Next.js - Free Next.js Tailwind Admin Dashboard Template
+<div align="center">
+  <img src="./public/Topic.png" alt="Logo da Topic" width="260" />
 
-TailAdmin is a free and open-source admin dashboard template built on **Next.js and Tailwind CSS** providing developers with everything they need to create a feature-rich and data-driven: back-end, dashboard, or admin panel solution for any sort of web project.
+  <h3>Inovação aberta para transformar desafios em soluções</h3>
 
-![TailAdmin - Next.js Dashboard Preview](./banner.png)
+  <p>
+    A Topic conecta empresas e startups por meio de desafios corporativos,
+    colaboração e acompanhamento de provas de conceito.
+  </p>
 
-With TailAdmin Next.js, you get access to all the necessary dashboard UI components, elements, and pages required to build a high-quality and complete dashboard or admin panel. Whether you're building a dashboard or admin panel for a complex web application or a simple website. 
+  <p>
+    <img src="https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
+    <img src="https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white" alt="React 19" />
+    <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 5" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" />
+  </p>
+</div>
 
-TailAdmin utilizes the powerful features of **Next.js 15** and common features of Next.js such as server-side rendering (SSR), static site generation (SSG), and seamless API route integration. Combined with the advancements of **React 19** and the robustness of **TypeScript**, TailAdmin is the perfect solution to help get your project up and running quickly.
+---
 
-## Overview
+## Prévia da aplicação
 
-TailAdmin provides essential UI components and layouts for building feature-rich, data-driven admin dashboards and control panels. It's built on:
+<p align="center">
+  <a href="./public/video-plataforma-topic.mp4">
+    <img src="./public/previa-topic.gif" alt="Prévia da plataforma Topic" width="900" />
+    <br />Assistir ao vídeo completo da Topic
+  </a>
+</p>
 
-- Next.js 15.x
-- React 19
-- TypeScript
-- Tailwind CSS V4
+<p align="center"><a href="https://plataforma-inovacao-aberta.vercel.app/">Acessar a aplicação</a></p>
 
-### Quick Links
-- [✨ Visit Website](https://tailadmin.com)
-- [📄 Documentation](https://tailadmin.com/docs)
-- [⬇️ Download](https://tailadmin.com/download)
-- [🖌️ Figma Design File (Community Edition)](https://www.figma.com/community/file/1463141366275764364)
-- [⚡ Get PRO Version](https://tailadmin.com/pricing)
+## Sobre o projeto
 
-### Demos
-- [Free Version](https://nextjs-free-demo.tailadmin.com)
-- [Pro Version](https://nextjs-demo.tailadmin.com)
+A **Topic** é uma plataforma de inovação corporativa que aproxima empresas e startups. Empresas podem organizar desafios de inovação e acompanhar propostas; startups podem descobrir oportunidades e apresentar provas de conceito (POCs) relacionadas aos desafios.
 
-### Other Versions
-- [HTML Version](https://github.com/TailAdmin/tailadmin-free-tailwind-dashboard-template)
-- [React Version](https://github.com/TailAdmin/free-react-tailwind-admin-dashboard)
-- [Vue.js Version](https://github.com/TailAdmin/vue-tailwind-admin-dashboard)
+Este repositório contém a aplicação **front-end** da Topic. A interface inclui páginas públicas, autenticação, formulários, dashboards e ferramentas administrativas que consomem uma API REST.
 
-## Installation
+## A dor
 
-### Prerequisites
-To get started with TailAdmin, ensure you have the following prerequisites installed and set up:
+O desafio proposto pela **Pague Menos** parte da necessidade de organizar a inovação aberta: reunir desafios corporativos, aproximar empresas de startups e acompanhar propostas ao longo do processo de avaliação. Quando essas informações ficam dispersas, encontrar soluções e acompanhar sua evolução exige mais esforço de quem participa da iniciativa.
 
-- Node.js 18.x or later (recommended to use Node.js 20.x or later)
+## A solução
 
-### Cloning the Repository
-Clone the repository using the following command:
+A Topic reúne esses processos em uma plataforma, conectando a publicação de desafios à participação das startups e à gestão de provas de conceito.
 
-```bash
-git clone https://github.com/TailAdmin/free-nextjs-admin-dashboard.git
+## Principais funcionalidades
+
+- Página pública para apresentar o programa e seus serviços.
+- Cadastro de empresa e de usuário organizador associado à empresa.
+- Login com direcionamento de acordo com o perfil recebido no token.
+- Consulta e busca de startups e desafios públicos.
+- Criação, edição, visualização e remoção de desafios.
+- Comentários e votos em desafios, além de objetivos estratégicos.
+- Envio de POC vinculada a um desafio, com descrição, contato e arquivo PDF.
+- Gestão e avaliação de POCs nos estados pendente, aceita e rejeitada.
+- Dashboards gerais e administrativos com indicadores.
+- Gestão de usuários, perfil, calendário e formulários configuráveis.
+- Interface adaptável a diferentes tamanhos de tela.
+
+## Jornada dos usuários
+
+As jornadas abaixo representam os caminhos disponíveis na interface. As ações efetivamente autorizadas dependem das permissões aplicadas pela API.
+
+### Visitante
+
+```mermaid
+flowchart LR
+    A[Acessa a página inicial] --> B[Conhece a Topic e os serviços]
+    B --> C[Entra na plataforma]
 ```
 
-> Windows Users: place the repository near the root of your drive if you face issues while cloning.
+### Administrador
 
-1. Install dependencies:
-    ```bash
-    npm install
-    # or
-    yarn install
-    ```
-    > Use `--legacy-peer-deps` flag if you face peer-dependency error during installation.
+```mermaid
+flowchart LR
+    A[Faz login] --> B[Acessa o dashboard administrativo]
+    B --> C[Consulta indicadores]
+    C --> D[Acessa a organização]
+    D --> E[Gerencia usuários]
+```
 
-2. Start the development server:
-    ```bash
-    npm run dev
-    # or
-    yarn dev
-    ```
+### Organizador
 
-## Components
+```mermaid
+flowchart TD
+    A[Cadastra empresa e organizador ou faz login] --> B[Acessa o dashboard]
+    B --> C[Organiza objetivos e desafios no funil]
+    C --> D[Cria, edita e publica desafios]
+    D --> E[Consulta startups e propostas de POC]
+    E --> F[Avalia e atualiza o status das propostas]
+    F --> G[Acompanha indicadores e gerencia usuários]
+```
 
-TailAdmin is a pre-designed starting point for building a web-based dashboard using Next.js and Tailwind CSS. The template includes:
+### Integrante de startup
 
-- Sophisticated and accessible sidebar
-- Data visualization components
-- Profile management and custom 404 page
-- Tables and Charts(Line and Bar)
-- Authentication forms and input elements
-- Alerts, Dropdowns, Modals, Buttons and more
-- Can't forget Dark Mode 🕶️
+```mermaid
+flowchart TD
+    A[Faz login] --> B[Acessa desafios publicados]
+    B --> C[Consulta detalhes de um desafio]
+    C --> D[Preenche a proposta de POC]
+    D --> E[Anexa um PDF de até 10 MB e envia]
+    E --> F[Consulta a área de POCs]
+```
 
-All components are built with React and styled using Tailwind CSS for easy customization.
+### Colaborador, observador e escritório de transformação
 
-## Feature Comparison
+```mermaid
+flowchart TD
+    A[Recebe acesso e faz login] --> B[Acessa o dashboard]
+    B --> C[Consulta desafios e funil de inovação]
+    C --> D[Explora startups e propostas]
+    D --> E[Participa conforme suas permissões]
+```
 
-### Free Version
-- 1 Unique Dashboard
-- 30+ dashboard components
-- 50+ UI elements
-- Basic Figma design files
-- Community support
+Esses três perfis compartilham a navegação geral exibida pelo frontend. O perfil de cada usuário e as permissões concedidas pela API determinam as operações disponíveis.
 
-### Pro Version
-- 5 Unique Dashboards: Analytics, Ecommerce, Marketing, CRM, Stocks (more coming soon)
-- 400+ dashboard components and UI elements
-- Complete Figma design file
-- Email support
+### Análise de uma POC
 
-To learn more about pro version features and pricing, visit our [pricing page](https://tailadmin.com/pricing).
+```mermaid
+flowchart TD
+    A[Proposta enviada] --> B[Consulta na gestão de POCs]
+    B --> C[Análise dos detalhes]
+    C --> D{Decisão}
+    D -->|Aceita| E[Status ACCEPTED]
+    D -->|Rejeitada| F[Status REJECTED]
+    D -->|Em análise| G[Status PENDING]
+```
 
-## Changelog
+## Arquitetura
 
-### Version 2.0.2 - [March 25, 2025]
+A Topic neste repositório é uma aplicação **Next.js com App Router**, React e TypeScript. O frontend utiliza Axios para se comunicar com os endpoints da API; a URL base vem da variável `NEXT_PUBLIC_API_URL`.
 
-- Upgraded to Next v15.2.3 for [CVE-2025-29927](https://nextjs.org/blog/cve-2025-29927) concerns
-- Included overrides vectormap for packages to prevent peer dependency errors during installation.
-- Migrated from react-flatpickr to flatpickr package for React 19 support
+```text
+plataforma-inovacao-squad03-front-end/
+├── public/                 # Logos, imagens e arquivos estáticos
+├── src/
+│   ├── api/                # Cliente HTTP e configuração da API
+│   ├── app/                # Rotas e layouts do Next.js
+│   ├── components/         # Componentes de página e reutilizáveis
+│   ├── context/            # Contextos de interface e filtros
+│   ├── hooks/              # Integrações com API e lógica reutilizável
+│   ├── layout/             # Navegação e estrutura administrativa
+│   ├── lib/                # Utilitários e estado compartilhado
+│   ├── schemas/            # Validações de formulários
+│   └── types/              # Tipos TypeScript
+├── package.json
+└── README.md
+```
 
-### Version 2.0.1 - [February 27, 2025]
+O backend, sua persistência e suas regras de negócio são mantidos fora deste repositório. A aplicação depende de uma API compatível e configurada para o ambiente usado.
 
-#### Update Overview
+## Tecnologias
 
-- Upgraded to Tailwind CSS v4 for better performance and efficiency.
-- Updated class usage to match the latest syntax and features.
-- Replaced deprecated class and optimized styles.
+As imagens das logos abaixo são servidas pelo [Simple Icons](https://simpleicons.org/), via CDN.
 
-#### Next Steps
+<p align="center">
+  <kbd>
+    <kbd>Front-end</kbd>
+    <br /><br />
+    <img src="https://cdn.simpleicons.org/nextdotjs/000000" width="48" height="48" alt="Next.js" title="Next.js" />
+    &nbsp;
+    <img src="https://cdn.simpleicons.org/react/149ECA" width="48" height="48" alt="React" title="React" />
+    &nbsp;
+    <img src="https://cdn.simpleicons.org/typescript/3178C6" width="48" height="48" alt="TypeScript" title="TypeScript" />
+    &nbsp;
+    <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
+    &nbsp;
+    <img src="https://cdn.simpleicons.org/axios/5A29E4" width="48" height="48" alt="Axios" title="Axios" />
+    &nbsp;
+    <img src="https://cdn.simpleicons.org/zod/3E67B1" width="48" height="48" alt="Zod" title="Zod" />
+    <br /><br />
+    Next.js 15 · React 19 · TypeScript 5 · Tailwind CSS 4 · Axios · Zod
+  </kbd>
+  &nbsp;
+  <kbd>
+    <kbd>Formulários e validação</kbd>
+    <br /><br />
+    React Hook Form · Zod · @hookform/resolvers
+    <br /><br />
+    Validação de entradas e gerenciamento de formulários.
+  </kbd>
+  &nbsp;
+  <kbd>
+    <kbd>Interface e visualização</kbd>
+    <br /><br />
+    Radix UI · Lucide React · Framer Motion · Sonner
+    <br /><br />
+    ApexCharts · FullCalendar · dnd-kit · Swiper
+  </kbd>
+</p>
 
-- Run npm install or yarn install to update dependencies.
-- Check for any style changes or compatibility issues.
-- Refer to the Tailwind CSS v4 [Migration Guide](https://tailwindcss.com/docs/upgrade-guide) on this release. if needed.
-- This update keeps the project up to date with the latest Tailwind improvements. 🚀
+Outras dependências da interface incluem Axios, React Icons, React DnD, AOS, Flatpickr e bibliotecas de componentes e utilitários. As versões estão declaradas em [`package.json`](./package.json).
 
-### v2.0.0 (February 2025)
-A major update focused on Next.js 15 implementation and comprehensive redesign.
+## Parceiros
 
-#### Major Improvements
-- Complete redesign using Next.js 15 App Router and React Server Components
-- Enhanced user interface with Next.js-optimized components
-- Improved responsiveness and accessibility
-- New features including collapsible sidebar, chat screens, and calendar
-- Redesigned authentication using Next.js App Router and server actions
-- Updated data visualization using ApexCharts for React
+A Topic foi desenvolvida a partir de um desafio proposto pela **Pague Menos**, com participação de **Amontada Valley** e **Ninna Hub**.
 
-#### Breaking Changes
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://github.com/Amontada-Valley-Codes.png?size=180" alt="Amontada Valley" width="120" />
+      <br /><strong>Amontada Valley</strong>
+    </td>
+    <td align="center" width="33%">
+      <img src="./public/logo-nina-light.png" alt="Ninna Hub" width="150" />
+      <br /><strong>Ninna Hub</strong>
+    </td>
+    <td align="center" width="33%">
+      <img src="./public/logo_pague_menos.png" alt="Pague Menos" width="150" />
+      <br /><strong>Pague Menos</strong>
+    </td>
+  </tr>
+</table>
 
-- Migrated from Next.js 14 to Next.js 15
-- Chart components now use ApexCharts for React
-- Authentication flow updated to use Server Actions and middleware
+## Equipe
 
-[Read more](https://tailadmin.com/docs/update-logs/nextjs) on this release.
+Colaboradores humanos listados na página de contribuições do [repositório no GitHub](https://github.com/Amontada-Valley-Codes/plataforma-inovacao-squad03-front-end/graphs/contributors). Os nomes são os informados nos perfis públicos; quando o perfil não informa nome, usamos o usuário do GitHub.
 
-#### Breaking Changes
-- Migrated from Next.js 14 to Next.js 15
-- Chart components now use ApexCharts for React
-- Authentication flow updated to use Server Actions and middleware
+<table>
+  <tr>
+    <td align="center" width="16.66%">
+      <img src="https://github.com/SamuelMelo08.png?size=180" width="130" height="130" alt="Foto de Samuel Melo" />
+      <br /><strong>Samuel Melo</strong>
+      <br /><a href="https://github.com/SamuelMelo08">GitHub</a>
+    </td>
+    <td align="center" width="16.66%">
+      <img src="https://github.com/DanielVerissimo1.png?size=180" width="130" height="130" alt="Foto de Daniel Verissimo" />
+      <br /><strong>Daniel Verissimo</strong>
+      <br /><a href="https://github.com/DanielVerissimo1">GitHub</a>
+      · <a href="https://br.linkedin.com/in/daniel-verissimo">LinkedIn</a>
+    </td>
+    <td align="center" width="16.66%">
+      <img src="https://github.com/Dev-Giovanna.png?size=180" width="130" height="130" alt="Foto de Dev-Giovanna" />
+      <br /><strong>Dev-Giovanna</strong>
+      <br /><a href="https://github.com/Dev-Giovanna">GitHub</a>
+    </td>
+    <td align="center" width="16.66%">
+      <img src="https://github.com/Iankev3.png?size=180" width="130" height="130" alt="Foto de Iankev3" />
+      <br /><strong>Iankev3</strong>
+      <br /><a href="https://github.com/Iankev3">GitHub</a>
+    </td>
+    <td align="center" width="16.66%">
+      <img src="https://github.com/andressaskm.png?size=180" width="130" height="130" alt="Foto de Andressa Soares" />
+      <br /><strong>Andressa Soares</strong>
+      <br /><a href="https://github.com/andressaskm">GitHub</a>
+    </td>
+    <td align="center" width="16.66%">
+      <img src="https://github.com/Davi-santos16.png?size=180" width="130" height="130" alt="Foto de Davi Castro" />
+      <br /><strong>Davi Castro</strong>
+      <br /><a href="https://github.com/Davi-santos16">GitHub</a>
+      · <a href="https://www.linkedin.com/in/davicastro213/">LinkedIn</a>
+    </td>
+  </tr>
+</table>
 
-### v1.3.4 (July 01, 2024)
-- Fixed JSvectormap rendering issues
+---
 
-### v1.3.3 (June 20, 2024)
-- Fixed build error related to Loader component
-
-### v1.3.2 (June 19, 2024)
-- Added ClickOutside component for dropdown menus
-- Refactored sidebar components
-- Updated Jsvectormap package
-
-### v1.3.1 (Feb 12, 2024)
-- Fixed layout naming consistency
-- Updated styles
-
-### v1.3.0 (Feb 05, 2024)
-- Upgraded to Next.js 14
-- Added Flatpickr integration
-- Improved form elements
-- Enhanced multiselect functionality
-- Added default layout component
-
-## License
-
-TailAdmin Next.js Free Version is released under the MIT License.
-
-## Support
-
-If you find this project helpful, please consider giving it a star on GitHub. Your support helps us continue developing and maintaining this template.
+<p align="center">
+  Topic — conectando empresas, startups e oportunidades de inovação.
+</p>

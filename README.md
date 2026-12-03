@@ -63,7 +63,7 @@ A Topic reúne esses processos em uma plataforma, conectando a publicação de d
 As jornadas abaixo representam os caminhos disponíveis na interface. As ações efetivamente autorizadas dependem das permissões aplicadas pela API.
 
 <details>
-<summary><strong>Visitante
+<summary><strong>Visitante</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -71,7 +71,10 @@ flowchart LR
     B --> C[Entra na plataforma]
 ```
 
-### Administrador
+</details>
+
+<details>
+<summary><strong>Administrador</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -81,7 +84,10 @@ flowchart LR
     D --> E[Gerencia usuários]
 ```
 
-### Organizador
+</details>
+
+<details>
+<summary><strong>Organizador</strong></summary>
 
 ```mermaid
 flowchart TD
@@ -93,7 +99,10 @@ flowchart TD
     F --> G[Acompanha indicadores e gerencia usuários]
 ```
 
-### Integrante de startup
+</details>
+
+<details>
+<summary><strong>Integrante de startup</strong></summary>
 
 ```mermaid
 flowchart TD
@@ -104,7 +113,10 @@ flowchart TD
     E --> F[Consulta a área de POCs]
 ```
 
-### Colaborador, observador e escritório de transformação
+</details>
+
+<details>
+<summary><strong>Colaborador, observador e escritório de transformação</strong></summary>
 
 ```mermaid
 flowchart TD
@@ -116,7 +128,10 @@ flowchart TD
 
 Esses três perfis compartilham a navegação geral exibida pelo frontend. O perfil de cada usuário e as permissões concedidas pela API determinam as operações disponíveis.
 
-### Análise de uma POC
+</details>
+
+<details>
+<summary><strong>Análise de uma POC</strong></summary>
 
 ```mermaid
 flowchart TD
@@ -126,9 +141,7 @@ flowchart TD
     D -->|Aceita| E[Status ACCEPTED]
     D -->|Rejeitada| F[Status REJECTED]
     D -->|Em análise| G[Status PENDING]
-```</strong></summary>
-
-
+```
 
 </details>
 

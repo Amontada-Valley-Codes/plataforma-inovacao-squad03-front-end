@@ -21,13 +21,14 @@
 ## Prévia da aplicação
 
 <p align="center">
-  <a href="./public/video-plataforma-topic.mp4">
-    <img src="./public/previa-topic.gif" alt="Prévia da plataforma Topic" width="900" />
-    <br />Assistir ao vídeo completo da Topic
-  </a>
+  <img src="./public/previa-topic.gif" alt="Demonstração animada da plataforma Topic" width="900" />
 </p>
 
-<p align="center"><a href="https://plataforma-inovacao-aberta.vercel.app/">Acessar a aplicação</a></p>
+<p align="center">
+  <a href="https://github.com/Amontada-Valley-Codes/plataforma-inovacao-squad03-front-end/raw/refs/heads/develop/public/video-plataforma-topic.mp4">▶ Assistir ou baixar o vídeo completo</a>
+  &nbsp; · &nbsp;
+  <a href="https://plataforma-inovacao-aberta.vercel.app/">Acessar a aplicação</a>
+</p>
 
 ## Sobre o projeto
 
@@ -61,7 +62,8 @@ A Topic reúne esses processos em uma plataforma, conectando a publicação de d
 
 As jornadas abaixo representam os caminhos disponíveis na interface. As ações efetivamente autorizadas dependem das permissões aplicadas pela API.
 
-### Visitante
+<details>
+<summary><strong>Visitante
 
 ```mermaid
 flowchart LR
@@ -124,7 +126,11 @@ flowchart TD
     D -->|Aceita| E[Status ACCEPTED]
     D -->|Rejeitada| F[Status REJECTED]
     D -->|Em análise| G[Status PENDING]
-```
+```</strong></summary>
+
+
+
+</details>
 
 ## Arquitetura
 
@@ -151,45 +157,23 @@ O backend, sua persistência e suas regras de negócio são mantidos fora deste 
 
 ## Tecnologias
 
-As imagens das logos abaixo são servidas pelo [Simple Icons](https://simpleicons.org/), via CDN.
-
 <p align="center">
-  <kbd>
-    <kbd>Front-end</kbd>
-    <br /><br />
-    <img src="https://cdn.simpleicons.org/nextdotjs/000000" width="48" height="48" alt="Next.js" title="Next.js" />
-    &nbsp;
-    <img src="https://cdn.simpleicons.org/react/149ECA" width="48" height="48" alt="React" title="React" />
-    &nbsp;
-    <img src="https://cdn.simpleicons.org/typescript/3178C6" width="48" height="48" alt="TypeScript" title="TypeScript" />
-    &nbsp;
-    <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
-    &nbsp;
-    <img src="https://cdn.simpleicons.org/axios/5A29E4" width="48" height="48" alt="Axios" title="Axios" />
-    &nbsp;
-    <img src="https://cdn.simpleicons.org/zod/3E67B1" width="48" height="48" alt="Zod" title="Zod" />
-    <br /><br />
-    Next.js 15 · React 19 · TypeScript 5 · Tailwind CSS 4 · Axios · Zod
-  </kbd>
-  &nbsp;
-  <kbd>
-    <kbd>Formulários e validação</kbd>
-    <br /><br />
-    React Hook Form · Zod · @hookform/resolvers
-    <br /><br />
-    Validação de entradas e gerenciamento de formulários.
-  </kbd>
-  &nbsp;
-  <kbd>
-    <kbd>Interface e visualização</kbd>
-    <br /><br />
-    Radix UI · Lucide React · Framer Motion · Sonner
-    <br /><br />
-    ApexCharts · FullCalendar · dnd-kit · Swiper
-  </kbd>
+  <img src="https://cdn.simpleicons.org/nextdotjs/white" width="42" height="42" alt="Next.js" title="Next.js" /> &nbsp;
+  <img src="https://cdn.simpleicons.org/react/149ECA" width="42" height="42" alt="React" title="React" /> &nbsp;
+  <img src="https://cdn.simpleicons.org/typescript/3178C6" width="42" height="42" alt="TypeScript" title="TypeScript" /> &nbsp;
+  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="42" height="42" alt="Tailwind CSS" title="Tailwind CSS" /> &nbsp;
+  <img src="https://cdn.simpleicons.org/axios/5A29E4" width="42" height="42" alt="Axios" title="Axios" /> &nbsp;
+  <img src="https://cdn.simpleicons.org/zod/3E67B1" width="42" height="42" alt="Zod" title="Zod" />
 </p>
 
-Outras dependências da interface incluem Axios, React Icons, React DnD, AOS, Flatpickr e bibliotecas de componentes e utilitários. As versões estão declaradas em [`package.json`](./package.json).
+| Área | Tecnologias |
+| --- | --- |
+| Aplicação | Next.js 15, React 19 e TypeScript 5 |
+| Estilo e interface | Tailwind CSS 4, Radix UI e Lucide React |
+| Comunicação e formulários | Axios, React Hook Form e Zod |
+| Visualização e interação | ApexCharts, FullCalendar, dnd-kit, Framer Motion e Swiper |
+
+As dependências e suas versões estão no [`package.json`](./package.json).
 
 ## Parceiros
 
